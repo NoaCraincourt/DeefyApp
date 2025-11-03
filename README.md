@@ -12,12 +12,12 @@ Ce projet consiste a créer une application de musique inspiré de spotify.
 
 ## Fonctionnalités Réalisées
 
-| N° | Fonctionnalité | Description | Statut | Autorisation |
+| N° | Fonctionnalité | Description | Statut |
 |----|---|---|---|---|
 | 1 | Mes playlists | Affiche la liste des playlists de l'utilisateur authentifié | ✓ Réalisée |
 | 2 | Cliquer sur une playlist | Affiche la playlist et la stocke en session | ✓ Réalisée |
-| 3 | Ajouter une piste | Ajoute une piste à une playlist | ✓ Réalisée | Propriétaire |
-| 4 | Créer une playlist | Crée une nouvelle playlist vide | ✓ Réalisée | Authentifié |
+| 3 | Ajouter une piste | Ajoute une piste à une playlist | ✓ Réalisée |
+| 4 | Créer une playlist | Crée une nouvelle playlist vide | ✓ Réalisée |
 | 5 | Afficher la playlist courante | Affiche le contenu stocké en session | ✓ Réalisée |
 | 6 | S'inscrire | Création d'un compte avec rôle STANDARD | ✓ Réalisée |
 | 7 | S'authentifier | Authentification via credentials | ✓ Réalisée |
