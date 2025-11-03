@@ -14,13 +14,14 @@ Ce projet consiste a créer une application de musique inspiré de spotify.
 
 | N° | Fonctionnalité | Description | Statut | Autorisation |
 |----|---|---|---|---|
-| 1 | Mes playlists | Affiche la liste des playlists de l'utilisateur authentifié | ✓ Réalisée | Utilisateur authentifié |
-| 2 | Cliquer sur une playlist | Affiche la playlist et la stocke en session | ✓ Réalisée | Propriétaire |
-| 3 | Ajouter une piste | Ajoute une piste à la playlist courante | ✓ Réalisée | Propriétaire |
+| 1 | Mes playlists | Affiche la liste des playlists de l'utilisateur authentifié | ✓ Réalisée |
+| 2 | Cliquer sur une playlist | Affiche la playlist et la stocke en session | ✓ Réalisée |
+| 3 | Ajouter une piste | Ajoute une piste à une playlist | ✓ Réalisée | Propriétaire |
 | 4 | Créer une playlist | Crée une nouvelle playlist vide | ✓ Réalisée | Authentifié |
-| 5 | Afficher la playlist courante | Affiche le contenu stocké en session | ✓ Réalisée | Propriétaire |
-| 6 | S'inscrire | Création d'un compte avec rôle STANDARD | ✓ Réalisée | Anonyme |
-| 7 | S'authentifier | Authentification via credentials | ✓ Réalisée | Anonyme |
+| 5 | Afficher la playlist courante | Affiche le contenu stocké en session | ✓ Réalisée |
+| 6 | S'inscrire | Création d'un compte avec rôle STANDARD | ✓ Réalisée |
+| 7 | S'authentifier | Authentification via credentials | ✓ Réalisée |
+| 8 | Se déconnecter | Permet a l'utilisateur de se déconnecter | ✓ Réalisée |
 
 ## Architecture et Sécurité
 
