@@ -6,7 +6,7 @@ Ce projet consiste a créer une application de musique inspiré de spotify.
 
 # Lien vers Git : https://github.com/NoaCraincourt/DeefyApp
 # Lien vers webetu : https://webetu.iutnc.univ-lorraine.fr/www/e47283u/DeefyApp/
-# Script : mit dans le zip
+# Script SQL : dans le dossier deefy_db_sql
 
 # Tableau de Bord - Projet Deefy
 
